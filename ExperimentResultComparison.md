@@ -14,7 +14,7 @@ In this example, `vnf0` is the Suricata VNF we agreed to use.
 | `param_repetition`| int | ID of the experiment repetition |
 | `param_exptimelimit`| int(seconds) | Experiment runtime (of a single configuration) |
 | `metric_vnf0_eth_input_rx_bytes`| float(byte) | Number of bytes received on the input interface of the Suricata container |
-| `metric_vnf0_suricata_bytes`| float(byte) | Number of bytes processed by Suricata [see here]() |
-| `metric_vnf0_suricata_dropped`| float(byte) | Number of bytes dropped by Suricata [see here]() |
-| `metric_vnf0_suricata_drops`| float(packets) | Number of packets dropped by Suricata  by Suricata [see here]() |
-| `metric_vnf0_suricata_packets`|float(packets) | Number pf packets processed  by Suricata [see here]() |
+| `metric_vnf0_suricata_bytes`| float(byte) | Number of bytes processed by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
+| `metric_vnf0_suricata_dropped`| float(byte) | Number of bytes dropped by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
+| `metric_vnf0_suricata_drops`| float(packets) | Number of packets dropped by Suricata  by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
+| `metric_vnf0_suricata_packets`|float(packets) | Number pf packets processed  by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
