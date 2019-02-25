@@ -22,7 +22,8 @@ In this example, `vnf0` is the Suricata VNF we agreed to use.
 
 ## Results (tng-bench)
 
-* TODO
+* Suricata experiment with changing number of CPU cores and memory (36 configurations x 1 repetition): [CSV](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/experiments/upb-vnf-bench-01/results_cpu_core_experiment.csv)
+* Suricata experiment with changing CPU bandwidth (60 configuration x 10 repetitions): [CSV](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/experiments/upb-vnf-bench-01/results_cpu_bw_experiment.csv)
 
 ## Results (Gym)
 
