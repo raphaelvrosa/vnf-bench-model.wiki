@@ -18,3 +18,16 @@ In this example, `vnf0` is the Suricata VNF we agreed to use.
 | `metric_vnf0_suricata_dropped`| float(byte) | Number of bytes dropped by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
 | `metric_vnf0_suricata_drops`| float(packets) | Number of packets dropped by Suricata  by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
 | `metric_vnf0_suricata_packets`|float(packets) | Number pf packets processed  by Suricata [see here](https://github.com/raphaelvrosa/vnf-bench-model/blob/master/docker-vnfs/suricata-ids/suricata/stats.py#L189) |
+
+
+## Results (tng-bench)
+
+* TODO
+
+## Results (Gym)
+
+* TODO
+
+## Comparison
+
+* ...
